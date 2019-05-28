@@ -17,7 +17,7 @@ Tools to consider:
 - SDIF - Sound Data Interchange Format
   - This seems to be pretty much what we want 
 - Spotify's Native Format
-  - [NFParam](https://github.com/spotify/NFParam) is worth looking at
+  - I previously looked at [NFParam](https://github.com/spotify/NFParam). It is simple and useful, but made primarily continuous parameters, and I want something that I can embed matrices or quaternions in. 
 - Nikhil's suggestion was to subclass `te::WaveAudioClip`, `te::MidiClip`, `te::AudioTrack`, or similar
   - PRO: Could be combined with SDIF of similar
   - Our software can use the sub class, but Tracktion Waveform will use its own base class. Need to test that when Waveform saves a .tracktionedit it does not overwrite the data. For example, if the structure looks like this, will Waveform remove `<CUSTOM_THINGY/>` when saving?
