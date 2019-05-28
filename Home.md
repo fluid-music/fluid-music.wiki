@@ -8,7 +8,7 @@ Ideally, the toolkit would be flexible to allow new forms of production, for exa
 - The 800,000 year piece
 - Cybernetic Production (feedback loops with AB testing and evolving content)
 
-## Embedding control info in a `.tracktionedit` file
+## Embedding control info in a `.tracktionedit`
 
 Tools to consider:
 - MIDI sysex
