@@ -12,12 +12,13 @@ Ideally, the toolkit would be flexible to allow new forms of production, for exa
 
 Tools to consider:
 - MIDI sysex
-  - PRO: Simple, guaranteed to work (and playback) with Waveform and tracktion engine unmodified
-  - Could potentially 
+  - PRO: Simple, guaranteed to work (and playback) with Waveform and with Tracktion Engine
+  - Will this bloat the edit file? 
 - SDIF - Sound Data Interchange Format
   - This seems to be pretty much what we want 
-- Spotify's Native Format
-  - I previously looked at [NFParam](https://github.com/spotify/NFParam). It is simple and useful, but made primarily continuous parameters, and I want something that I can embed matrices or quaternions in. 
+- Spotify's Native Format, for example [NFParam](https://github.com/spotify/NFParam) has some overlap with SDIF.
+  - NFParam is clean and simple, but made primarily continuous parameters.
+  - I want something that I can embed matrices or quaternions in for storing AR paths. 
 - Nikhil's suggestion was to subclass `te::WaveAudioClip`, `te::MidiClip`, `te::AudioTrack`, or similar
   - PRO: Could be combined with SDIF of similar
   - Our software can use the sub class, but Tracktion Waveform will use its own base class. Need to test that when Waveform saves a .tracktionedit it does not overwrite the data. For example, if the structure looks like this, will Waveform remove `<CUSTOM_THINGY/>` when saving?
