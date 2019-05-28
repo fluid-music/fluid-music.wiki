@@ -13,7 +13,7 @@ Ideally, the toolkit would be flexible to allow new forms of production, for exa
 Tools to consider:
 - MIDI sysex
   - PRO: Simple, guaranteed to work (and playback) with Waveform and with Tracktion Engine
-  - Will this bloat the edit file? 
+  - Will this bloat the `.tracktionedit` file? 
 - SDIF - Sound Data Interchange Format
   - This seems to be pretty much what we want, but we have to trick Waveform into playing it somehow. 
 - Spotify's Native Format, for example [NFParam](https://github.com/spotify/NFParam) has some overlap with SDIF.
