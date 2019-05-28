@@ -1,6 +1,8 @@
 # Main Objectives and Ideas
 
-1. Make it trivially easy to render and publish music videos combining **DAW style timeline** (Edit decision list, with VSTs etc) and **procedural content**.
+1. Make it trivially easy to render and publish music videos combining the following:
+  - **DAW style timeline** (Edit decision list, with VSTs etc) 
+  - **procedural content**
 1. Rendering should work for both music (Tracktion Engine) and video (OpenFrameworks). 
 1. others?
 
