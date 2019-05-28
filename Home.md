@@ -26,6 +26,7 @@ Tools to consider:
 <CUSTOM_THINGY/>
 </AUDIOCLIP>
 ```
+
   - At the root level of the XML structure, XML elements unknown to Waveform are preserved (on save, etc), but things could get complicated at the clip/track level. For example if we split the clip, and then save will the extra control parameters be preserved? Perhaps the extra control parameters could be embedded inside midi notes, which (by default) look like this:
 
 ```xml
