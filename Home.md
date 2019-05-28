@@ -21,13 +21,14 @@ Tools to consider:
 - Nikhil's suggestion was to subclass `te::WaveAudioClip`, `te::MidiClip` or `te::AudioTrack`
   - PRO: Could be combined with SDIF of similar
   - Our software can use the sub class, but Tracktion Waveform will use its own base class. Need to test that when Waveform saves a .tracktionedit it does not overwrite the data. For example, if the structure looks like this, will Waveform remove `<CUSTOM_THINGY/>` when saving?
+
 ```xml
 <AUDIOCLIP>
 <CUSTOM_THINGY/>
 </AUDIOCLIP>
 ```
 
-  - At the root level of the XML structure, XML elements unknown to Waveform are preserved (on save, etc), but things could get complicated at the clip/track level. For example if we split the clip, and then save will the extra control parameters be preserved? Perhaps the extra control parameters could be embedded inside midi notes, which (by default) look like this:
+At the root level of the XML structure, XML elements unknown to Waveform are preserved (on save, etc), but things could get complicated at the clip/track level. For example if we split the clip, and then save will the extra control parameters be preserved? Perhaps the extra control parameters could be embedded inside midi notes, which (by default) look like this:
 
 ```xml
 <MIDICLIP name="Charles Midi Clip" start="0.0" length="6.0" offset="0.0" id="1016" sync="0" colour="ffff0000" currentTake="0" speed="1.0" groupID="1002">
