@@ -15,7 +15,7 @@ Tools to consider:
   - PRO: Simple, guaranteed to work (and playback) with Waveform and with Tracktion Engine
   - Will this bloat the edit file? 
 - SDIF - Sound Data Interchange Format
-  - This seems to be pretty much what we want 
+  - This seems to be pretty much what we want, but we have to trick Waveform into playing it somehow. 
 - Spotify's Native Format, for example [NFParam](https://github.com/spotify/NFParam) has some overlap with SDIF.
   - NFParam is clean and simple, but made primarily continuous parameters.
   - I want something that I can embed matrices or quaternions in for storing AR paths. 
