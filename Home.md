@@ -5,14 +5,14 @@
 1. others?
 
 Ideally, the toolkit would be flexible to allow new forms of production, for example
-- the 800,000 year piece
+- The 800,000 year piece
 - Cybernetic Production (feedback loops with AB testing and evolving content)
 
 ## Embedding control info in a `.tracktionedit` file
 
 Tools to consider:
 - MIDI sysex
-  - PRO: Simple, guaranteed to work with Waveform and tracktion engine unmodified
+  - PRO: Simple, guaranteed to work (and playback) with Waveform and tracktion engine unmodified
   - Could potentially 
 - SDIF - Sound Data Interchange Format
   - This seems to be pretty much what we want 
@@ -20,22 +20,23 @@ Tools to consider:
   - [NFParam](https://github.com/spotify/NFParam) is worth looking at
 - Nikhil's suggestion was to subclass `te::WaveAudioClip`, `te::MidiClip` or `te::AudioTrack`
   - PRO: Could be combined with SDIF of similar
-  - Our software can use the sub class, but Tracktion Waveform will use its own base class. Need to test that when Waveform saves a .tracktionedit it does not overwrite the data. For example, if the structure looks like this, will Waveform remove `<CUSTOM_THINGY/>` when saving? This does not happen at the root level of the XML structure, but things could get complicated at the clip level. 
+  - Our software can use the sub class, but Tracktion Waveform will use its own base class. Need to test that when Waveform saves a .tracktionedit it does not overwrite the data. For example, if the structure looks like this, will Waveform remove `<CUSTOM_THINGY/>` when saving?
 ```
 <AUDIOCLIP>
 <CUSTOM_THINGY/>
 </AUDIOCLIP>
 ```
+  - At the root level of the XML structure, XML elements unknown to Waveform are preserved (on save, etc), but things could get complicated at the clip/track level. For example if we split the clip, and then save will the extra control parameters be preserved? Perhaps the extra control parameters could be embedded inside midi notes, which (by default) look like this:
+```
+<MIDICLIP name="Charles Midi Clip" start="0.0" length="6.0" offset="0.0" id="1016" sync="0" colour="ffff0000" currentTake="0" speed="1.0" groupID="1002">
+...
+<SEQUENCE ver="1" channelNumber="1">
+        <NOTE p="40" b="0.0" l="2.0" v="127" c="0"/>
+        <NOTE p="49" b="4.0" l="4.0" v="127" c="0"/>
+        <NOTE p="53" b="2.0" l="2.0" v="127" c="0"/>
+</SEQUENCE>
+```
+
 ## Other Stuff
 
 Add me...
-Some things to think about
-- How to embed control information?
-- Render many derivative versions or variations of a piece
-  - Other fun procedural content stuff
-- Timeline for rendering content with OpenFrameworks kind of like ofTimeline 
-- Use as a source for open frameworks stuff
-- ...others?
-
-
-##
