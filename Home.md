@@ -18,7 +18,7 @@ Tools to consider:
   - This seems to be pretty much what we want 
 - Spotify's Native Format
   - [NFParam](https://github.com/spotify/NFParam) is worth looking at
-- Nikhil's suggestion was to subclass `te::WaveAudioClip`, `te::MidiClip` or `te::AudioTrack`
+- Nikhil's suggestion was to subclass `te::WaveAudioClip`, `te::MidiClip`, `te::AudioTrack`, or similar
   - PRO: Could be combined with SDIF of similar
   - Our software can use the sub class, but Tracktion Waveform will use its own base class. Need to test that when Waveform saves a .tracktionedit it does not overwrite the data. For example, if the structure looks like this, will Waveform remove `<CUSTOM_THINGY/>` when saving?
 
@@ -38,6 +38,7 @@ At the root level of the XML structure, XML elements unknown to Waveform are pre
         <NOTE p="49" b="4.0" l="4.0" v="127" c="0"/>
         <NOTE p="53" b="2.0" l="2.0" v="127" c="0"/>
 </SEQUENCE>
+</MIDICLIP>
 ```
 
 ## Other Stuff
