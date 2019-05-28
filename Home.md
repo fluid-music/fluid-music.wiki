@@ -7,7 +7,3 @@
 Ideally, the toolkit would be flexible to allow new forms of production, for example
 - The 800,000 year piece
 - Cybernetic Production (feedback loops with AB testing and evolving content)
-
-## Other Stuff
-
-Add me...
