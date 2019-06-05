@@ -9,3 +9,8 @@
 Ideally, the toolkit would be flexible to allow new forms of production, for example
 - The 800,000 year piece
 - Cybernetic Production (feedback loops with AB testing and evolving content)
+
+# Short Term Goals
+
+- record and playback OSC
+  - Currently the app structure assumes that we run one command, and then exit. We want to run this more like a daemon. Instead of calling quit() after all command line argument are handled, we have to handle the lifetime of the the application. Charles will do this on the `playback` branch. 
