@@ -1,8 +1,8 @@
 # Supported VSTs
 
 - The `#T` series plugins that come with Tracktion Waveform, including:
-  - `TEqualizerVst2`
-  - `TCompressorVst2`
+  - `fluid.TEqualizerVst2`
+  - `fluid.TCompressorVst2`
 - [DragonflyRoomReverb](https://github.com/michaelwillis/dragonfly-reverb/tree/3.2.1)
   - See [Apple Support Page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac) on how to authorize these
 - Several U-He plugins
