@@ -7,4 +7,4 @@
   - See [Apple Support Page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac) on how to authorize these
 - Several U-He plugins
   - [Podolski](https://u-he.com/products/podolski/)
-  - TyrellN6 ([Download via Amazona.de](https://www.amazona.de/freeware-synthesizer-tyrell-n6-plugin-vst-au-win-mac/))
+  - `fluid.TyrellN6Vst2` [U-He page](https://u-he.com/products/tyrelln6/), Download [via Amazona.de](https://www.amazona.de/freeware-synthesizer-tyrell-n6-plugin-vst-au-win-mac/)
