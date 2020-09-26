@@ -3,9 +3,11 @@
 - The `#T` series plugins that come with Tracktion Waveform, including:
   - `fluid.TEqualizerVst2`
   - `fluid.TCompressorVst2`
-- [DragonflyRoomReverb](https://github.com/michaelwillis/dragonfly-reverb/tree/3.2.1)
-  - On Mac, download, extract, and move these to `~/Library/Audio/Plug-Ins/VST/`
-  - On Mac Catalina, see [Apple Support Page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac) on how to authorize these on Catalina
+- Dragonfly Reverb Plugins:
+  - `fluid.DragonflyRoomReverb`
+  - Download via [Github](https://github.com/michaelwillis/dragonfly-reverb/tree/3.2.1)
+  - On Mac: download, extract, and move these to `~/Library/Audio/Plug-Ins/VST/`
+  - On Mac Catalina: additional steps required to authorize. See [Apple Support Page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac)
 - Several U-He plugins
   - `fluid.PodolskiVst2`
     - [U-He page (with download)](https://u-he.com/products/podolski/) 
