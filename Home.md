@@ -7,5 +7,9 @@
   - On Mac, download, extract, and move these to `~/Library/Audio/Plug-Ins/VST/`
   - On Mac Catalina, see [Apple Support Page](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac) on how to authorize these on Catalina
 - Several U-He plugins
-  - `fluid.PodolskiVst2` [U-He page (with download)](https://u-he.com/products/podolski/) This fantastic, minimalist synth is based on the Roland Juno 60. Great for PWM sounds. 
-  - `fluid.TyrellN6Vst2` [U-He page](https://u-he.com/products/tyrelln6/), Download [via Amazona.de](https://www.amazona.de/freeware-synthesizer-tyrell-n6-plugin-vst-au-win-mac/)
+  - `fluid.PodolskiVst2`
+    - [U-He page (with download)](https://u-he.com/products/podolski/) 
+  - `fluid.TyrellN6Vst2`
+    - This fantastic, minimalist synth is based on the Roland Juno 60. Great for PWM sounds. 
+    - [U-He page](https://u-he.com/products/tyrelln6/)
+    - Download [via Amazona.de](https://www.amazona.de/freeware-synthesizer-tyrell-n6-plugin-vst-au-win-mac/)
