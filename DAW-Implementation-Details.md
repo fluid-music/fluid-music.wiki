@@ -7,10 +7,10 @@ Panning automation works in reaper:
 Volume Automation in reaper:
 - Track volume and volume automation each have their own value. The two gain/voltage/multipliers are multiplied together
 - If the fader is set to -infdb (voltage = 0), and the automation is set to +6 db (voltage ~= 2)  the output will be 0.
-- This is the same as multiplying by one then the other, which is how `tracksToFluidMessage` is currently implemented
+- This is the same as multiplying by one then the other, which is how `sessionoFluidMessage` is currently implemented
 
 Width Automation in reaper:
 - Behaves as if the "Stereo Pan" width knob and the width automation happen in parallel. 
-  - Could be implemented as two bipolar control signals that are multiplied be each other before configuring the width parameter
-  - Could also be implemented as two width parameters in parallel (I think the order is arbitrary, because x*y==y*x)
-- I think it is not worth emulating the reaper behavior in the fluid engine for now. It appears that the only way to do this is to implement two parallel width controls in each width rack (one for setting, and one for automation) However, it would be unusual to really use this in practice. If you are automating the width, you typically don't need an additional width knob to adjust the results. 
+  - Could be implemented as two bipolar control signals that are multiplied by each other before configuring the width parameter
+  - Could also be implemented as two width parameters in parallel (I think the order is arbitrary because x*y==y*x)
+- When deserializing to a `.tracktionEdit`, this is emulated in C++ via a custom rack that is added to each track
