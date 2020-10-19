@@ -12,5 +12,5 @@ Volume Automation in reaper:
 Width Automation in reaper:
 - Behaves as if the "Stereo Pan" width knob and the width automation happen in parallel. 
   - Could be implemented as two bipolar control signals that are multiplied by each other before configuring the width parameter
-  - Could also be implemented as two width parameters in parallel (I think the order is arbitrary because x*y==y*x)
+  - Could also be implemented as two width parameters in parallel (I think the order is arbitrary because `x*y==y*x`)
 - When deserializing to a `.tracktionEdit`, this is emulated in C++ via a custom rack that is added to each track
