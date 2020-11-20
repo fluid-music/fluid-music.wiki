@@ -4,7 +4,7 @@ DAWs have small but consequential differences in how they implement features. So
 
 Panning automation works in reaper:
 - The automation value and the knob values are effectively added together, (but limited to the [-1,1] range, obviously)
-- If the pan knob is %100 left, and the automation value is %100 right, the result is center. This is NOT how `tracksToFluidMessage` is currently implemented.  In `tracksToFluidMessage` the two panning values are applied sequentially, and the example above the output would be muted.
+- If the pan knob is %100 left, and the automation value is %100 right, the result is center.
 
 Volume Automation in reaper:
 - Track volume and volume automation each have their own value. The two gain/voltage/multipliers are multiplied together
