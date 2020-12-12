@@ -40,3 +40,10 @@ Tracktion:
 - `te::AudioTrack` (derives from `te::ClipTrack`) 
     - `AudioTrack`s are the basic track type, and they supports both audio and midi clips.
     - Unlike reaper tracks, tracktion `AudioTrack` instances cannot have children/sub-tracks.
+
+## Cross-Platform file references
+Reaper: 
+- On MacOS, I tried replacing a (relative, not absolute) `SOURCE` `FILE` filepath with a Windows style path. Reaper was still able to find the file correctly
+
+Tracktion:
+- Requires testing
